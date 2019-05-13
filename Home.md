@@ -16,12 +16,12 @@ Git은 적절히 활용하면 svn보다 더 협업을 잘 도와줄 수 있는 �
 2. [Git Flow란](git-study/Git%20Flow란.md)
 3. [Merge](git-study/Merge.md)
 4. [Rebase](git-study/Rebase.md)
-5. [SVN과 Git의 차이점](git-study/SVN과 Git의 차이점)
+5. [SVN과 Git의 차이점](git-study/SVN과%20Git의%20차이점)
 
 ## Spring
 
 1. [스프링 공부 정리](spring-study/스프링%20공부%20정리.md)
-2. [ORM과 JPA 그리고 Hibernate](spring-study/ORM과 JPA 그리고 Hibernate)
-3. [JSP와 서블릿](spring-study/JSP와 서블릿)
-4. [스프링 MVC 패턴의 흐름](spring-study/스프링 MVC 패턴의 흐름)
+2. [ORM과 JPA 그리고 Hibernate](spring-study/ORM과%20JPA%20그리고%20Hibernate)
+3. [JSP와 서블릿](spring-study/JSP와%20서블릿)
+4. [스프링 MVC 패턴의 흐름](spring-study/스프링%20MVC%20패턴의%20흐름)
 
